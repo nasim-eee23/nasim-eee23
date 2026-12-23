@@ -1,3 +1,4 @@
+#Hi, I am Nasim. Welcome to my profile!!
 # 💫 About Me:
 🔭 I am currently studying EEE in my 3rd year at KUET.<br>👯 I am looking to collaborate on electronic materials and simulation projects.<br>🤝 I am looking for help with electronic materials concepts and DFT/SCF workflows.<br>🌱 I am currently learning DFT, SCF, PCB design, and circuit simulation.<br>💬 Ask me about electronic materials and circuit simulation<br>⚡ Fun fact I love turning complex circuit theory into simulations even if they break a few times first!
 
